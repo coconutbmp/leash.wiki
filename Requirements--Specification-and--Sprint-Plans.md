@@ -1,0 +1,58 @@
+## Requirements 
+
+Here we will document the refined requirements based on what was given by the client during our first client meeting for sprint 1. 
+The following 5 requirements were given by the client for this sprint:
+
+-Create a user profile (allow for logging in with a google profile)
+
+-Have a "create your budget page", (Implement a create budget" button such that when clicked, a mini page should pop up)
+
+-Implement a page showing a summary of financial activity.
+
+-Add a page called 'loans/liabilities' (display details of loans taken out). 
+
+-Based on the repayment/payment amounts, the app should calculate what remains from what is set aside (in the budget) to pay for the loan/debt.
+
+
+
+## Sprint Planning
+
+### Roles
+
+In the sprint planning, we divided the project into several categories, with each team member choosing which category they would like to take up as their role. The list of the categories and the corresponding members is as follows: 
+
+• Back-end:  Hewitt Nyambalo (2362907); Ama Commey (2312836); 
+
+• Database: Ama Commey (2312836); Liam Carstens (2304903); 
+
+• Front-End:Liam Carstens (2304903);  Michael Coker (2277795);
+
+• Admin:  Michael Coker (2277795);
+
+• Testing: Liam Carstens (2304903);  Hewitt Nyambalo (2362907)
+
+We may change roles in later sprints depending on the amount of assistance required. 
+The roles aren't strict and mainly serve as our expectations of what part of the project we will be mainly working on.
+ 
+We decided to divide the requirements into tasks that all of us will work to accomplish mainly within our roles.
+We also established the user stories we will accomplish and the acceptance tests to be conducted. 
+
+### User Stories
+
+1. As an unauthorised user, I can log in or sign up to gain access to the remaining pages of the app. 
+2. As an authorised user,  I can add my budget details and submit them to store them for later use.
+3. As an authorised user, I can access a summary page to view a summary of my financial activity.
+4. As an authorised user, I can enter details of my loans and liabilities to view them later on and keep track of how much money I have access to.
+
+
+### User Acceptance Tests
+
+1. Given I am an unauthorised user, when I sign up or log in, then I will gain access to the remaining pages of the app.
+2. Given I am an authorised user, when I add my budget details and submit them, then they will be stored for later use
+3. Given I am an authorised user, when I access a summary page, then I will view my financial activity.
+4. Given I am an authorised user, when I enter details of my loans and liabilities, then I will view them later on and keep track of how much money I have access to.
+
+
+
+ 
+
