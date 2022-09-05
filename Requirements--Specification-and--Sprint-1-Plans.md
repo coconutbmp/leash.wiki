@@ -30,7 +30,8 @@ In the sprint planning, we divided the project into several categories, with eac
 • Admin:  Michael Coker (2277795);
 
 • Testing: Liam Carstens (2304903);  Hewitt Nyambalo (2362907);
-* Server: Liam Carstens (2304903);
+
+• Server: Liam Carstens (2304903);
 
 We may change roles in later sprints depending on the amount of assistance required. 
 The roles aren't strict and mainly serve as our expectations of what part of the project we will be mainly working on.
