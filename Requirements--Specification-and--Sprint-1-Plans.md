@@ -21,15 +21,16 @@ The following 5 requirements were given by the client for this sprint:
 
 In the sprint planning, we divided the project into several categories, with each team member choosing which category they would like to take up as their role. The list of the categories and the corresponding members is as follows: 
 
-• Back-end:  Hewitt Nyambalo (2362907); Ama Commey (2312836); 
+• Back-end:  Hewitt Nyambalo (2362907); Ama Commey (2312836); Liam Carstens (2304903);
 
-• Database: Ama Commey (2312836); Liam Carstens (2304903); 
+• Database: Ama Commey (2312836); Michael Coker (2277795);
 
-• Front-End:Liam Carstens (2304903);  Michael Coker (2277795);
+• Front-End: Liam Carstens (2304903); Hewitt Nyambalo (2362907)
 
 • Admin:  Michael Coker (2277795);
 
-• Testing: Liam Carstens (2304903);  Hewitt Nyambalo (2362907)
+• Testing: Liam Carstens (2304903);  Hewitt Nyambalo (2362907);
+* Server: Liam Carstens (2304903);
 
 We may change roles in later sprints depending on the amount of assistance required. 
 The roles aren't strict and mainly serve as our expectations of what part of the project we will be mainly working on.
