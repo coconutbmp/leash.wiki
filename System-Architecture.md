@@ -22,7 +22,7 @@ Database layer: This will handle the storage and retrieval of the data from a da
 
 
 
-# UML Diagrams
+# Some 4+1 Architecture Diagrams
 ***
 
 ### Use Case Diagram
@@ -30,3 +30,16 @@ Database layer: This will handle the storage and retrieval of the data from a da
 
 ## Deployment Diagram
 ![Screenshot (25)](https://user-images.githubusercontent.com/111632162/188931245-148efaf7-8583-40a7-af36-806f040428ee.png)
+
+# Extra diagrams
+
+###  High Level Diagram showing communication between layers
+
+![image](https://user-images.githubusercontent.com/78669694/188931612-8c1d38c8-bb94-483a-95c2-e5b17f75f32b.png)
+
+
+### Entity Relationship diagram Draft (will be updated as sprint progresses)
+
+![image](https://user-images.githubusercontent.com/78669694/188931864-7cd027d8-2da7-4a1a-a705-3d26988ce4d8.png)
+
+
