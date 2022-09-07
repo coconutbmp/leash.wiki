@@ -3,9 +3,12 @@
 Here we will document the refined requirements based on what was given by the client during our first client meeting for sprint 1. 
 The following 5 requirements were given by the client for this sprint:
 
--Create a user profile (allow for logging in with a google profile)
+-Implement login and sign out features
+- Allow for logging in with a third party such as google
 
--Have a "create your budget page", (Implement a create budget" button such that when clicked, a mini page should pop up)
+-Have a "create your budget page"
+-Implement a create budget" button such that when clicked, a mini page should pop up
+-This mini page should contain fields allowing the user to input their details
 
 -Implement a page showing a summary of financial activity.
 
