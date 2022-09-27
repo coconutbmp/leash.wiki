@@ -34,7 +34,7 @@ Database layer: This will handle the storage and retrieval of the data from a da
 ## Activity Diagram
 ![image](https://user-images.githubusercontent.com/78669694/192515704-fd166034-bf7b-4143-9749-0797b47037ce.png)
 
-## State Diagram
+## State Diagrams
 ![image](https://user-images.githubusercontent.com/78669694/192515758-8be60ae7-d241-4568-80ea-b4792037e121.png)
 
 
