@@ -25,19 +25,19 @@ Database layer: This will handle the storage and retrieval of the data from a da
 # Some 4+1 Architecture Diagrams
 ***
 
-## Use Case Diagram
+## Scenarios: Use Case Diagram
 ![UseCaseDiagram](https://user-images.githubusercontent.com/111632162/188919575-fd6729de-a0a7-4b9a-ba73-d9dfa46e5c4e.png)
 
-## Deployment Diagram
+## Physical View: Deployment Diagram
 ![Screenshot (25)](https://user-images.githubusercontent.com/111632162/188931245-148efaf7-8583-40a7-af36-806f040428ee.png)
 
-## Activity Diagram
+## Process View: Activity Diagram
 ![image](https://user-images.githubusercontent.com/78669694/192515704-fd166034-bf7b-4143-9749-0797b47037ce.png)
 
-## State Diagrams
+## Logical View: State Diagrams
 ![image](https://user-images.githubusercontent.com/78669694/192515758-8be60ae7-d241-4568-80ea-b4792037e121.png)
 
-## Component Diagram
+## Development View: Component Diagram
 
 ![image](https://user-images.githubusercontent.com/78669694/192576574-71143c1f-4d83-4f37-9e86-3a524f23496a.png)
 
