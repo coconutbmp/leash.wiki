@@ -33,7 +33,7 @@ Database layer: This will handle the storage and retrieval of the data from a da
 
 ## Process View: Activity Diagram
 ![image](https://user-images.githubusercontent.com/78669694/192515704-fd166034-bf7b-4143-9749-0797b47037ce.png)
-##Process View: Sequence Diagram
+## Process View: Sequence Diagram
 ![SequenceDiagram](https://user-images.githubusercontent.com/111632162/195646980-5b066d8e-2aee-44d8-ab2c-6a425a201db0.png)
 
 
