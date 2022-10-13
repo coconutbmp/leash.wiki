@@ -1,4 +1,4 @@
-## #  High Level Outline
+##   High Level Outline
 
 We decided upon a 3-tier architectural style with closed layers. This made the most sense, as it fits with the business rules; given requirements and allows us to easily make changes to the individual components later on in the development cycles of future sprints if need be. Some more precise reasons why we picked this architectural style include:
 
