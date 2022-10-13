@@ -1,4 +1,4 @@
-#  High Level Outline
+## #  High Level Outline
 
 We decided upon a 3-tier architectural style with closed layers. This made the most sense, as it fits with the business rules; given requirements and allows us to easily make changes to the individual components later on in the development cycles of future sprints if need be. Some more precise reasons why we picked this architectural style include:
 
@@ -36,6 +36,9 @@ Database layer: This will handle the storage and retrieval of the data from a da
 
 ## Logical View: State Diagrams
 ![image](https://user-images.githubusercontent.com/78669694/192515758-8be60ae7-d241-4568-80ea-b4792037e121.png)
+Logical View: Class Diagram
+![ClassDiagram1](https://user-images.githubusercontent.com/111632162/195640186-ab576f03-c301-457c-a164-1c3a9237c6df.png)
+
 
 ## Development View: Component Diagram
 
