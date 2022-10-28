@@ -1,6 +1,6 @@
 ## Requirements
 
-We had to work on the 4 requirements below
+We had to work on the requirements below
 
 - Add a new kind of chart for the Summaries section. 
 - Enable a user to toggle between viewing more or less budget information.
