@@ -34,9 +34,9 @@ Database layer: This will handle the storage and retrieval of the data from a da
 ## Process View: Activity Diagram
 ![image](https://user-images.githubusercontent.com/78669694/192515704-fd166034-bf7b-4143-9749-0797b47037ce.png)
 ## Process View: Sequence Diagrams
-![DraftSequence1](https://user-images.githubusercontent.com/111632162/201518448-671cba88-9313-4918-b549-6634ed7b0ad8.png)
-![DraftSequence3](https://user-images.githubusercontent.com/111632162/201518450-95de7cef-92ac-47d5-899a-76d0c899090d.png)
-![DraftSequence2](https://user-images.githubusercontent.com/111632162/201518451-09e51680-8381-4f84-968b-aaad658b3315.png)
+![FinalSequence1](https://user-images.githubusercontent.com/111632162/201520204-c7e9a440-88ba-4941-9286-553844fe95f1.png)
+![FinalSequence2](https://user-images.githubusercontent.com/111632162/201520206-95586abc-a87c-42a3-811c-76f810bd8896.png)
+![FinalSequence3](https://user-images.githubusercontent.com/111632162/201520207-a6f6ffda-6376-4b5d-906d-8ca62754b428.png)
 
 
 ## Logical View: State Diagrams
