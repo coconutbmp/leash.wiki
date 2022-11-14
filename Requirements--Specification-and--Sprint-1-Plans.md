@@ -23,11 +23,11 @@ The following 6 requirements were given by the client for this sprint:
 
 In the sprint planning, we divided the project into several categories, with each team member choosing which category they would like to take up as their role. The list of the categories and the corresponding members is as follows: 
 
-• Back-end:  Hewitt Nyambalo (2362907); Ama Commey (2312836); Liam Carstens (2304903);
+• Back-end:  Hewitt Nyambalo (2362907); Liam Carstens (2304903);
 
 • Database: Ama Commey (2312836); Michael Coker (2277795);
 
-• Front-End: Liam Carstens (2304903); Hewitt Nyambalo (2362907)
+• Front-End: Liam Carstens (2304903)
 
 • Admin:  Michael Coker (2277795);
 
